@@ -2,5 +2,5 @@ Name:
 Matric Number: 
 Machine Learning Algorithm Used: Random Forest Regressor
 Model Persistence Method: Joblib
-Live Render.com URL: 
-GitHub Repository Link: 
+Live Render.com URL: https://houseprice-project-israel-ekebafe.onrender.com
+GitHub Repository Link: https://github.com/iekebafe2303308-stack/houseprice_project_israel_ekebafe_23ch034183.git
