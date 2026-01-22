@@ -15,6 +15,7 @@ house-prices-advanced-regression-techniques.zip
 train.csv
 test.csv
 sample_submission.csv
+model/Housing.csv
 
 # OS
 .DS_Store
