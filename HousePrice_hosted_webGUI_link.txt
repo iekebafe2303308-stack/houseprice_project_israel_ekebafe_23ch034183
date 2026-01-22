@@ -1,5 +1,5 @@
-Name: 
-Matric Number: 
+Name: Israel Ekebafe
+Matric Number: 23ch034183
 Machine Learning Algorithm Used: Random Forest Regressor
 Model Persistence Method: Joblib
 Live Render.com URL: https://houseprice-project-israel-ekebafe.onrender.com
